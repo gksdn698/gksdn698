@@ -25,7 +25,7 @@
 | 프로젝트 | 내용 | 기술 |
 | --- | --- | --- |
 | **[AI 면접 리허설](https://github.com/gksdn698/AI-Interview-Project)**<br>2026.12.15 ~ 12.24 | 말 습관까지 돌아보는 면접 연습 웹. 바이브 코딩으로 만들었습니다. | Next.js, TypeScript, Supabase, Gemini API |
-| **[도서관리 사이트](https://github.com/gksdn698/library)**<br>2024.02 ~ 2024.06, 2026.12 수정 | 혼자 만든 첫 웹. 2년 전 못 찾은 버그를 찾아 고쳤습니다. | Java, Spring MVC, Oracle, Docker |
+| **[도서관리 사이트](https://github.com/gksdn698/library)**<br>2024.02 ~ 2024.06, 2026.12 수정 | 혼자 만든 첫 웹. 2년 전 못 찾은 버그를 찾아 고쳤습니다. | Java, Spring MVC, Oracle, JSP, HTML, CSS |
 
 ## 기술
 
